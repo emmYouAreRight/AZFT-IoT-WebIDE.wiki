@@ -3,8 +3,9 @@ Welcome to the AZFT-IoT-WebIDE wiki!
 # Log
 
 ## 2019.1.20
-- [ ] Menu 样式调整
-- [ ] TinyLink 流程传递 project name
+- [x] Menu 样式调整
+- [x] TinyLink 流程传递 project name
+- [x] TinySim 嵌入到 IDE 中
 
 ## 2019.1.19
 - [x] 源代码目录整理
